@@ -1,0 +1,15 @@
+[theme]
+# A cor principal (botões, sliders, seleção)
+primaryColor = "#00FF7F"  # Um Verde Primavera vibrante
+
+# A cor de fundo geral do site
+backgroundColor = "#0E1117" # Um preto suave (quase cinza chumbo), cansa menos a vista que o preto puro
+
+# A cor de fundo da barra lateral (Menu)
+secondaryBackgroundColor = "#262730" # Um cinza um pouco mais claro para destacar o menu
+
+# A cor do texto
+textColor = "#FAFAFA" # Branco quase puro para leitura fácil
+
+# Fonte do texto
+font = "sans serif"
